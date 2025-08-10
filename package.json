@@ -1,0 +1,40 @@
+{
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.12.4",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build --ssr src/entry-server.tsx --outDir build/ssr",
+    "build:ssr": "vite build --ssr src/entry-server.tsx --outDir build/ssr",
+    "preview:ssr": "node node-ssr-server.js"
+  },
+  "dependencies": {
+    "@corvu/resizable": "^0.2.5",
+    "@kobalte/core": "^0.13.10",
+    "@solid-primitives/event-listener": "^2.4.3",
+    "@solid-primitives/rootless": "^1.5.2",
+    "@solid-primitives/scheduled": "^1.5.2",
+    "@solidjs/meta": "^0.29.4",
+    "@solidjs/router": "^0.15.3",
+    "@webbuf/blake3": "^1.0.127",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "corvu": "^0.7.2",
+    "htmlrewriter": "^0.0.13",
+    "lottie-web": "^5.13.0",
+    "solid-js": "^1.9.8",
+    "solid-transition-group": "^0.3.0",
+    "tailwind-merge": "^3.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "@types/node": "^24.0.10",
+    "tailwindcss": "^4.1.11",
+    "tw-animate-css": "^1.3.5",
+    "typescript": "~5.8.3",
+    "vite": "^7.0.1",
+    "vite-plugin-pages": "^0.33.1",
+    "vite-plugin-solid": "^2.11.8"
+  }
+}
